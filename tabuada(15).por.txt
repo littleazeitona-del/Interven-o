@@ -1,0 +1,20 @@
+programa
+{
+	funcao inicio ()
+	{
+		inteiro resultado, i, tabuada
+		
+		escreva("Digite que tabuada você quer ver: ")
+		leia(tabuada)
+		
+		limpa()
+		
+		para(i = 1; i <= 10; i++){
+          resultado = tabuada * i
+          escreva(tabuada, " * ", i, " = ", resultado, "\n")
+		}
+		
+	}
+}
+
+Bianca Figueiredo Santos, 1 ano C

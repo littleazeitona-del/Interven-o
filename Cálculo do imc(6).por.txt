@@ -1,0 +1,19 @@
+programa
+{
+	funcao inicio ()
+	{
+	
+	real peso, altura, imc
+	
+	escreva("Qual é o seu peso? ")
+	leia(peso)
+	escreva("Qual é sua altura? ")
+	leia(altura)
+		
+		imc = peso / (altura * altura)
+		
+		limpa()
+		
+		escreva("Seu IMC é igual a: ", imc)
+	}
+}

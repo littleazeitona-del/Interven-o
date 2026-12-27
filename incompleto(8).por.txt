@@ -1,0 +1,13 @@
+programa
+{
+	funcao inicio ()
+	{
+		
+	inteiro n, par, impar
+	
+	escreva("Digite um número inteiro: ")
+	leia(n)
+	
+	se(n )
+	}
+}

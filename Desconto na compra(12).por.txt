@@ -1,0 +1,26 @@
+programa
+{
+	funcao inicio ()
+	{
+		
+	real valordacompra, desconto, valorfinal
+	
+	escreva("Qual o valor da compra? ")
+	leia(valordacompra)
+	
+	limpa()
+	
+	se(valordacompra > 100){
+	desconto = valordacompra * 0.10
+	valorfinal = valordacompra - desconto
+	}
+	senao{
+	valorfinal = valordacompra
+	}
+	
+	escreva("O valor final da sua conta é: ", valorfinal)
+	
+	}
+}
+
+Bianca Figueiredo Santos, 1 ano C

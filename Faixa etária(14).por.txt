@@ -1,0 +1,27 @@
+programa
+{
+	funcao inicio ()
+	{
+	
+	inteiro idade
+	
+	escreva("Qual a sua idade? ")
+	leia(idade)
+	
+	se(idade <= 12){
+		escreva("Você é uma criança.")
+	}
+	senao se(idade <= 17){
+		escreva("Você é adolescente.")
+	}
+	senao se(idade <= 59){
+		escreva("Você é adulto.")
+	}
+	senao se(idade >= 60){
+		escreva("Você é idoso.")
+	}
+		
+	}
+}	
+
+Bianca Figueiredo Santos, 1 ano C

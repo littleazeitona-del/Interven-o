@@ -1,0 +1,42 @@
+programa
+{
+	funcao inicio ()
+	{
+
+    inteiro opcao
+    real n1, n2, conta
+    
+    escreva("Escolha: 1- somar, 2- subtrair, 3- multiplicar, 4- Dividir: ")
+    leia(opcao)
+    
+    escreva("Digite o primeiro número: ")
+    leia(n1)
+    escreva("Digite o segundo número: ")
+    leia(n2)
+    
+    limpa()
+    
+    se(opcao == 4 e n2 == 0.0){
+    	escreva("O zero não é divissivel. ")
+    }
+    
+    escolha(opcao)
+    {
+    caso 1: conta = n1 + n2
+    pare
+    caso 2: conta = n1 - n2
+    pare
+    caso 3: conta = n1 * n2
+    pare
+    caso 4: conta = n1 / n2
+    pare
+    caso contrario: escreva("Opção inválida!")
+    pare
+    }
+    
+    escreva(" O resultado da sua conta é: ", conta)
+		
+	}
+}
+
+Bianca Figueiredo Santos, 1 ano C

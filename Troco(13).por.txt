@@ -1,0 +1,29 @@
+programa
+{
+	funcao inicio ()
+	{
+	
+	real valordacompra, pagamento, troco, dinheirofaltando
+	
+	escreva("Qual o valor da compra? ")
+	leia(valordacompra)
+	escreva("Qual o valor entregue para pagamento? ")
+	leia(pagamento)
+	
+	se(valordacompra == pagamento){
+		escreva("Obrigado pela preferência :D")
+	}
+	se(valordacompra < pagamento){
+		troco = pagamento - valordacompra
+		escreva("seu troco é de ", troco, " R$.")
+	}
+	se(valordacompra > pagamento){
+		dinheirofaltando = valordacompra - pagamento
+		escreva("Falta ", dinheirofaltando, " R$ no pagamento.")
+	}
+	
+		
+	}
+}
+
+Bianca Figueiredo Santos, 1 ano C
