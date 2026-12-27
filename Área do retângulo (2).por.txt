@@ -1,0 +1,19 @@
+programa
+{
+	funcao inicio ()
+	{
+		real base, altura, area
+		
+		escreva("Qual a base do retangulo? ")
+		leia(base)
+		escreva("Qual a altura do retangulo? ")
+		leia(altura) 
+		
+		area = base * altura
+		
+		limpa()
+		
+		escreva("O retângulo tem uma área de ", area, ".")
+		
+	}
+}

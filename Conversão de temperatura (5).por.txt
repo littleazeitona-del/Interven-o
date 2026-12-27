@@ -1,0 +1,18 @@
+programa
+{
+	funcao inicio ()
+	{
+		
+	 real celsius, fahrenheit
+	 
+	 escreva("Qual é a temperatura em celsius? ")
+	 leia(celsius)
+	 
+	 fahrenheit = celsius * 1.8 + 32
+	 
+	 limpa()
+	 
+	 escreva("A temperatura convertida  em fahrenheits é igual a: " , fahrenheit)
+		
+	}
+}

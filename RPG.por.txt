@@ -1,0 +1,94 @@
+programa
+{
+	funcao inicio ()
+	{
+		
+		
+	inteiro vidadobicho = 100, vidadosoldado = 100, classe, acao
+	
+	escreva("Você está em missão, uma criatura gigante de 4 patas corre em sua direção. \n Sua vida: 70  Vida da criatura: 100 \n Primeiramente, qual a sua classe? \n")
+	escreva("Escolha: \n 1-guerreiro \n 2-curandeiro \n 3-bruxo \n")
+	leia(classe)
+	
+	limpa()
+	
+	se(classe == 1){
+		escreva("Escolha: \n 1-atacar \n 2-defender \n 3-fugir \n")
+		leia(acao)
+		se(acao == 1){
+			escreva("Seu ataque tira 30 pontos de vida da criatura, mas ela te contra ataca no processo, lhe tirando 15 pontos de vida.")
+			vidadobicho = vidadobicho - 30
+			vidadosoldado = vidadosoldado - 15
+		}
+		se(acao == 2){
+		escreva("A criatura tenta te atacar, mas você contêm o ataque.")
+		}
+		se(acao == 3){
+			escreva("Você tenta fugir mas seu equipamento muito pesado te deixa lento, menos 20 pontos de vida.")
+			vidadosoldado = vidadosoldado - 20
+		}
+	}
+	
+	
+	se(classe == 2){
+		escreva("Escolha: \n 1-poção de cura \n 2-atacar \n 3-fugir \n")
+		leia(acao)
+		se(acao == 1){
+		escreva("Você curou 10 pontos de vida.")
+		vidadosoldado = vidadosoldado + 10
+		}
+		se(acao == 2){
+			escreva("Você não tem habilidades para isso.")
+			vidadosoldado = vidadosoldado - vidadosoldado
+		}
+		se(acao ==  3)
+		escreva("Você fugiu.")
+	}
+	
+	
+	se(classe == 3){
+		escreva("Escolha: \n 1-bola de fogo \n 2-poção de invisibilidade \n 3-fugir \n")
+		leia(acao)
+		se(acao == 1){
+			escreva("Seu ataque dá 50 pontos de dano na criatura.")
+			vidadobicho = vidadobicho - 50
+		}
+		se(acao == 2){
+			escreva("Sua poção te deixa furtivo, a criatura nao consegue te atacar.")
+		}
+		se(acao == 3)
+		escreva("A criatura te alcança.")
+		vidadosoldado = vidadosoldado - vidadosoldado
+	}
+	
+	
+	senao{
+		escreva("Opção inválida")
+	}
+	
+
+	
+	enquanto(vidadobicho >= 1 e vidadobicho >= 1){
+		escreva("\n Sua vida: " , vidadosoldado, " \n Vida da criatura: " , vidadobicho)
+	}
+	
+	}
+}
+icho == 0){
+		escreva("Você ganhou!")
+	}
+	
+	se(vidadosoldado == 0){
+		escreva("Você perdeu!")
+	}
+	
+	}
+	}
+	
+	}
+}
+eu!")
+	}
+	
+	}
+}

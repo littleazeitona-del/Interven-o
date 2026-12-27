@@ -1,0 +1,31 @@
+programa
+{
+	funcao inicio ()
+	{
+		
+		real n1, n2, soma, media
+		
+		escreva("Digite a 1⁰ nota: ")
+		leia(n1)
+		escreva("Digite a 2⁰ nota: ")
+		leia(n2)
+		
+		soma = n1 + n2
+		media = soma / 2
+		
+		limpa()
+		
+		se(media >= 10){
+		 escreva("Parabéns! Aprovado.")
+		}
+		
+		senao se(media >= 6){
+			escreva("Aprovado.")
+		}
+		
+		senao{
+			escreva("Reprovado.")
+		}
+		
+	}
+}
