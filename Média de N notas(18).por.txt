@@ -1,0 +1,28 @@
+programa
+{
+	funcao inicio ()
+	{
+		
+		real nota, media, soma = 0, i
+		inteiro quantidade
+		
+		escreva("Quantas notas seram digitadas? ")
+		leia(quantidade)
+		
+		limpa()
+		
+		para(i = 1; i <= quantidade; i++){
+			escreva("Qual a nota do aluno? ")
+			leia(nota)
+			soma = soma + nota
+			media = soma / quantidade
+		}
+
+        limpa()
+        
+       escreva("A media do aluno é: ", media)
+		
+	}
+}
+
+   Bianca Figueiredo Santos, 1 ano C

@@ -1,0 +1,17 @@
+programa
+{
+	funcao inicio ()
+	{
+		
+		inteiro i, np = 0, soma = 0
+		
+		para(i = 1; i <= 50; i++){
+			se(i % 2 == 0){
+				np = np + 1
+		    	soma = soma + i
+			}
+		} 
+			escreva(" existem ", np," números pares de 1 ate 50 e o resultado da soma deles é: ", soma)
+		
+	}
+}

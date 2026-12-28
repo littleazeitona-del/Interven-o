@@ -1,0 +1,20 @@
+programa
+{
+	funcao inicio ()
+	{
+		inteiro N, i, soma = 0
+		
+		escreva("Escreva um limite para a contagem: ")
+		leia(N)
+		
+		limpa()
+		
+		para(i = 1; i <= N; i++){
+			soma = soma + N	
+			escreva("O resultado da soma é: ", soma, "\n")
+		}
+		
+	}
+}
+
+Bianca Figueiredo Santos, 1 ano C

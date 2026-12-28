@@ -1,0 +1,16 @@
+programa
+{
+  
+    funcao saudacao()
+    {
+    	escreva("Olá, boas vindas!")
+    }
+
+	funcao inicio ()
+	{
+	 saudacao()
+		
+		
+		
+	}
+}
