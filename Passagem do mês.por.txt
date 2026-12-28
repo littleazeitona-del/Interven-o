@@ -1,0 +1,20 @@
+programa
+{
+	funcao inicio ()
+	{
+		
+		real preco, dias, valor
+		
+		escreva("Qual o preço da passagem de ônibus? ")
+		leia(preco)
+		escreva("Quantos dias você vai à escola no mês? ")
+		leia(dias)
+		
+		limpa() 
+		
+		valor = (preco * 2) * dias
+		
+		escreva("Pegando o ônibus duas vezes ao dia você pagará ", valor, " R$ ao mês")
+		
+	}
+}

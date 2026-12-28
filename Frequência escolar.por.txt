@@ -1,0 +1,23 @@
+programa
+{
+	funcao inicio ()
+	{
+		
+		inteiro aulas, faltas
+		
+		escreva("Quantas aulas teve o semestre? ")
+		leia(aulas)
+		escreva("Quantas faltas o aluno teve no semestre? ")
+		leia(faltas)
+		
+		se(faltas > aulas * 0.25){
+			escreva("Aprovado.")
+		}
+		senao{
+			escreva("Reprovado.")
+		}
+		
+		
+	}
+}
+    Bianca Figueiredo Santos, 1 ano C

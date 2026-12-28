@@ -1,0 +1,29 @@
+programa
+{
+	funcao inicio ()
+	{
+		
+		inteiro idade
+		cadeia temdoc
+		logico maiordeidade, documento
+		
+		escreva("Qual a sua idade? ")
+		leia(idade)
+		escreva("Tem documentos com você? ")
+		leia(temdoc)
+		
+		limpa()
+		
+		maiordeidade = idade >= 18
+		documento = temdoc == "sim" ou temdoc == "Sim" ou temdoc == "s" ou temdoc == "ss" ou temdoc == "S" ou temdoc == "Ss"
+		
+		se(maiordeidade e documento){
+			escreva("Pode entrar na festa.")
+		}
+		senao{
+			escreva("Não pode entrar na festa.")
+		}
+	}
+}
+
+  Bianca Figueiredo Santos, 1 ano C

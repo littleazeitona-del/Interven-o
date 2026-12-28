@@ -1,0 +1,24 @@
+programa
+{
+	funcao inicio ()
+	{
+		
+		real internet, usados, restante
+		
+		escreva("Quantos gigabytes tem seu pacote de internet? ")
+		leia(internet)
+		limpa()
+		escreva("Quantos gigabytes você já usou? ")
+		leia(usados)
+		limpa()
+		
+		restante = internet - usados
+		
+		se(restante >= 1){
+			escreva("Lhe restam ", restante, " gigabytes de internet.")
+		}
+		senao{
+			escreva("Sua internet acabou.")
+		}
+	}
+}

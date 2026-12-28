@@ -1,0 +1,23 @@
+programa
+{
+	funcao inicio ()
+	{
+		
+		real preco, pessoas, divisao
+		
+		escreva("Qual o preço gasto na pizza? ")
+		leia(preco)
+		
+		limpa()
+		
+		escreva("A turma é composta por quantas pessoas? ")
+		leia(pessoas)
+		
+		limpa()
+		
+		divisao = preco / pessoas
+		
+		escreva("Cada pessoa pagará ", divisao, " R$")
+		
+	}
+}

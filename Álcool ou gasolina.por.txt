@@ -1,0 +1,24 @@
+programa
+{
+	funcao inicio ()
+	{
+		
+		real precodag, precodoa
+		
+		escreva("Qual o preço da gasolina? ")
+		leia(precodag)
+		
+		limpa()
+		
+		escreva("Qual o preço do álcool? ")
+		leia(precodoa)
+		
+		se(precodoa < precodag * 0.70){
+			escreva("Compensa abastecer com o álcool.")
+		}
+		senao{
+			escreva("Não compensa abastecer com álcool.")
+		}
+	}
+}
+Bianca Figueiredo Santos, 1 ano C

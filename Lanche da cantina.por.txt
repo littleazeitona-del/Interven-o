@@ -1,0 +1,27 @@
+programa
+{
+	funcao inicio ()
+	{
+		
+		real precodosalgado, precodosuco, pagamento, quantossucos, quantossalgados
+		
+		escreva("Qual o preço do salgado? ")
+		leia(precodosalgado)
+		escreva("Qual o preço do suco? ")
+		leia(precodosuco)
+		
+		limpa()
+		
+		escreva("Quantos salgados você quer? ")
+		leia(quantossalgados)
+		escreva("Quantos sucos você quer? ")
+		leia(quantossucos)
+		
+		limpa()
+		
+		pagamento = (precodosalgado * quantossalgados) + (precodosuco * quantossucos)
+		
+		escreva("O valor da sua compra é: ", pagamento)
+		
+	}
+}

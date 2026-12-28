@@ -1,0 +1,31 @@
+programa
+{
+	funcao inicio ()
+	{
+		
+		logico velho, estudante
+		inteiro idade
+		cadeia tuestuda
+		
+		escreva("Quantos anos você tem? ")
+		leia(idade)
+		
+		escreva("Você é estudante? ")
+		leia(tuestuda)
+		
+		limpa()
+		
+		velho = idade >= 60
+		estudante = tuestuda == "Sim" ou tuestuda == "sim" ou tuestuda == "ss" ou tuestuda == "Ss" ou tuestuda == "s" ou tuestuda == "S"
+		
+		se(estudante ou velho){
+			escreva("Você paga meia entrada no cinema.")
+		}
+		senao{
+				escreva("Você paga entrada completa no cinema.")
+			}
+		}
+	}
+}
+
+    Bianca Figueiredo Santos, 1 ano C

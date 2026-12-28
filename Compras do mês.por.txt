@@ -1,0 +1,28 @@
+programa
+{
+	funcao inicio ()
+	{
+		
+		real preco, compra = 0
+		real maior = 0
+		inteiro quantidade, produto = 0
+		
+		escreva("Quantos produtos você comprou? ")
+		leia(quantidade)
+		
+		limpa()
+		
+		para(inteiro i= 1; i <= quantidade; i++){
+			escreva("Qual o preço do produto? ")
+			leia(preco)
+			compra = compra + preco
+			se(preco > maior){
+				maior = preco
+			}
+		}
+		
+		escreva("O total da sua compra foi: ", compra, " e o preço mais alto pago por produto foi: ", maior)
+	
+	}
+}
+    Bianca Figueiredo Santos, 1 ano C
